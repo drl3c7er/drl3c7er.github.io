@@ -1,0 +1,11 @@
+---
+layout: post
+year: 2026
+title: "Non-Interactive Threshold Structure-Preserving Signatures on Equivalence Classes"
+authors: Sherman S. M. Chow, Kiran Deep Ghosh, Bart Preneel, Mahdi Sedaghat, and Daniel Slamanig
+venue: IACR Cryptology ePrint Archive Report 2026/3364
+pdf: https://eprint.iacr.org/2026/3364.pdf
+web: https://eprint.iacr.org/2026/3364
+---
+
+
