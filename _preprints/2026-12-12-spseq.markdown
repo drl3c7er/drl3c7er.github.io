@@ -1,0 +1,11 @@
+---
+layout: post
+year: 2026
+title: "Structure-Preserving Signatures on Equivalence Classes from Standard Assumptions via Trapdoor Testing"
+authors: Omid Mir, Octavio Perez-Kempner, and Daniel Slamanig
+venue: IACR Cryptology ePrint Archive Report 2026/3514
+pdf: https://eprint.iacr.org/2026/3514.pdf
+web: https://eprint.iacr.org/2026/3514
+---
+
+
